@@ -4,8 +4,7 @@ Application web de quiz Vrai/Faux + QCM sur l'Islam (niveaux débutant → avanc
 Développée avec HTML/CSS/JS vanilla + localStorage.
 
 **Liens utiles**  
-- ▶︎ [Jouer directement](https://ton-username.github.io/ton-repo/)  
-- ▶︎ [Voir le code source](../)  
+- ▶︎ [Jouer directement](https://m2sltco-ux.github.io/islam-quiz/)   
 - ▶︎ [Signaler un bug / proposer une question](https://github.com/ton-username/ton-repo/issues)
 
 ## Sommaire rapide
