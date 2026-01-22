@@ -25,7 +25,6 @@ Le jeu est **entièrement jouable hors ligne** une fois chargé.
 - [[Boutique & objets]] → tous les items, prix moyens, utilité  
 - [[Calendrier cadeaux pré-Ramadan 2026]] → comment ça marche, récompenses, rattrapage  
 - [[Comment suggérer des questions]] → modèle + où proposer tes idées  
-- [[Problèmes connus & FAQ]] → réponses aux questions fréquentes
 
 N’hésite pas à ouvrir une **Issue** sur le dépôt si tu veux :  
 - signaler un bug  
