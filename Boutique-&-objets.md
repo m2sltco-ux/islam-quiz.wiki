@@ -1,5 +1,3 @@
-# Boutique & objets
-
 La **Boutique Quotidienne** est ton principal moyen d’acheter des objets utiles pour progresser plus vite.  
 Elle se rafraîchit **tous les jours à minuit** (heure locale de ton navigateur) et propose **3 objets aléatoires** avec :
 
