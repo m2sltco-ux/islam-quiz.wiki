@@ -90,6 +90,6 @@ Chaque version correspond à une étape importante du développement.
 
 Dernière mise à jour de cette page : 22 janvier 2026
 
-Si tu veux ajouter une nouvelle version ou corriger quelque chose, ouvre une discussion ici : [[Discussions sur GitHub]]
+Si tu veux ajouter une nouvelle version ou corriger quelque chose, ouvre une discussion ici : [[Discussions sur GitHub]](https://github.com/m2sltco-ux/islam-quiz/discussions/1)
 
 Reviens sur [[Accueil]] pour naviguer dans le Wiki.
