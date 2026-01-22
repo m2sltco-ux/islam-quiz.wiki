@@ -1,5 +1,3 @@
-# Versions / Changelog
-
 Historique complet des mises à jour du Quiz Islam.  
 Chaque version correspond à une étape importante du développement.
 
