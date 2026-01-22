@@ -24,7 +24,6 @@ Le jeu est **entièrement jouable hors ligne** une fois chargé.
 - [[Succès (achievements)]] → liste complète des 25 succès + objectifs  
 - [[Boutique & objets]] → tous les items, prix moyens, utilité  
 - [[Calendrier cadeaux pré-Ramadan 2026]] → comment ça marche, récompenses, rattrapage  
-- [[Thèmes et niveaux de difficulté]] → répartition des questions (facile → avancé)  
 - [[Comment suggérer des questions]] → modèle + où proposer tes idées  
 - [[Problèmes connus & FAQ]] → réponses aux questions fréquentes
 
