@@ -1,9 +1,9 @@
 La **Boutique Quotidienne** est ton principal moyen d’acheter des objets utiles pour progresser plus vite.  
 Elle se rafraîchit **tous les jours à minuit** (heure locale de ton navigateur) et propose **3 objets aléatoires** avec :
 
-- Prix variable (autour du prix de base ±50–60 %)
+- Des prix variable
 - Stock limité (1 à 5 selon l’objet)
-- Offres qui changent chaque jour → reviens souvent !
+- Offres qui changent chaque jour 
 
 ## Liste des objets disponibles
 
