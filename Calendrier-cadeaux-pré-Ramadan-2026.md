@@ -1,5 +1,3 @@
-# Calendrier cadeaux pré-Ramadan 2026
-
 Le **calendrier cadeaux** est une petite récompense spéciale pour motiver les joueurs à revenir tous les jours avant le Ramadan 2026.  
 Il commence **30 jours avant le début officiel du Ramadan** et permet de réclamer une récompense par jour.
 
