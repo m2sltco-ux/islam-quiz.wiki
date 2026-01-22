@@ -1,17 +1,14 @@
 # Quiz Islam – Documentation & Aide 🌙
 
 Bienvenue sur le wiki officiel du **Quiz Islam** !  
-Un jeu web 100 % gratuit pour tester et approfondir ses connaissances en Islam (Vrai/Faux + QCM, plusieurs niveaux de difficulté).
+Un jeu web 100 % gratuit pour tester et approfondir ses connaissances en Islam (Vrai/Faux, QCM, plusieurs niveaux de difficulté).
 
 **Jouer directement** →  
 [https://m2sltco-ux.github.io/islam-quiz/](https://m2sltco-ux.github.io/islam-quiz/)
 
-**Code source ouvert** →  
-[github.com/m2sltco-ux/islam-quiz](https://github.com/m2sltco-ux/islam-quiz)
-
 ## Présentation rapide
 
-Quiz Islam est un petit projet personnel créé pour la oumma :  
+Quiz Islam est un petit projet personnel créé pour tous avec différant modes de jeu comme :  
 - Mode **Vrai/Faux** (Classique, Chrono, Infini)  
 - Mode **QCM** (4 choix par question)  
 - **Défi du jour** (5 questions → bonus 200 XP si 5/5)  
@@ -36,5 +33,7 @@ N’hésite pas à ouvrir une **Issue** sur le dépôt si tu veux :
 - proposer de nouvelles questions  
 - suggérer une fonctionnalité  
 - demander une explication
+
+Et merci d'avoir lu ce wiki 😄 
 
 
