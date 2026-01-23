@@ -56,7 +56,7 @@ Actuellement tout est en localStorage → facile à modifier via la console.
 
 
 Si une de ces idées te plaît particulièrement ou si tu en as d’autres à ajouter :  
-→ Ouvre une discussion ici : [[Discussions sur GitHub]] (https://github.com/m2sltco-ux/islam-quiz/discussions/1)  
+→ Ouvre une discussion ici : [[Discussions sur GitHub]](https://github.com/m2sltco-ux/islam-quiz/discussions/1)  
 ou propose directement tes questions pour le Mode Ramadan !
 
 Dernière mise à jour de cette page : 22 janvier 2026
