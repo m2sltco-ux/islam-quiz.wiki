@@ -26,6 +26,7 @@ Le jeu est **entièrement jouable hors ligne** une fois chargé.
 - [[Calendrier cadeaux pré-Ramadan 2026]] → comment ça marche, récompenses, rattrapage  
 - [[Comment suggérer des questions]] → modèle + où proposer tes idées  
 - [[Versions  Changelog]] → version + information
+- [[Prochaines mises à jour – Roadmap]] → idées futures et ajouts prévus
 
 N’hésite pas à ouvrir une **Issue** sur le dépôt si tu veux :  
 - signaler un bug  
