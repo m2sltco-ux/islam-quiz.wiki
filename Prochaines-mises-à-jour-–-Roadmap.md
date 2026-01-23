@@ -7,9 +7,9 @@ Un mode spécial activé automatiquement pendant le mois de Ramadan 2026 (et peu
 **Fonctionnalités prévues :**
 - Questions avec thème Ramadan (Tarawih, Laylat al-Qadr, zakat al-fitr, itikaf, dua spécifiques…)
 - Bonus quotidien automatique pendant le mois (ex: +20 % XP chaque jour)
-- Mode "Tarawih Challenge" : série de questions après chaque prière (optionnel)
-- Intégration avec le calendrier cadeaux : les jours déjà claimés donnent un boost supplémentaire
-- Fin du mode : message "Ramadan Mubarak – Merci d’avoir joué pendant le mois béni !"
+- De -50% à -75% de promo dans la boutique pour ce mois
+- Toute nouvelle boutique 
+
 
 ## 2. Compatibilité complète des bonus / indices avec tous les modes
 Actuellement, certains bonus ne fonctionnent pas partout. Objectif : uniformiser.
@@ -17,21 +17,18 @@ Actuellement, certains bonus ne fonctionnent pas partout. Objectif : uniformiser
 **Améliorations prévues :**
 - **Indice** → utilisable dans **TOUS** les modes (y compris QCM et Chrono)
 - **Double XP** → s’applique aussi au Mode Infini et au Défi du Jour
-- **Revive** → utilisable aussi en Mode Chrono (revive 1 timeout) et en QCM (revive 1 erreur)
-- **Daily Reroll** → pourra aussi reroll une question aléatoire dans une partie en cours (pas seulement le Défi du Jour)
 - Affichage clair dans chaque mode : "Bonus actif : Double XP ×2" ou "Indice restant : 2"
 
-## 3. Amélioration du Mode Chrono + nouveaux succès
+
+
+## 3. Amélioration du Mode Chrono 
 Le mode Chrono va devenir plus fun et plus motivant.
 
 **Améliorations prévues :**
 - Plusieurs niveaux de difficulté Chrono (Facile 15s, Normal 10s, Difficile 7s)
 - Classement spécifique Chrono (meilleur temps total ou meilleur score sans erreur)
-- Nouveaux succès :
-  - "Chrono Passionné" → 10 parties Chrono terminées
-  - "Maître Chrono" → 3 × 10/10 en Chrono Difficile
-  - "Vitesse Éclair +" → 10/10 en moins de 60 secondes totales
-- Animation "Perfect Chrono" avec confettis si 10/10 sans aucun warning timer
+
+ 
 
 ## 4. Niveaux de difficulté dans le mode QCM
 Actuellement le QCM est fixe. On va le rendre progressif comme le mode Classique.
@@ -55,13 +52,11 @@ Actuellement tout est en localStorage → facile à modifier via la console.
 
 ## Autres idées en vrac (pas encore priorisées)
 - Mode "Révision" : rejouer seulement les questions ratées
-- Catégories de questions (Aqida, Sirah, Fiqh, Hadith…)
-- Thème sombre/clair toggle
 - Partage de score (image ou lien)
-- Discord officiel pour la communauté
+
 
 Si une de ces idées te plaît particulièrement ou si tu en as d’autres à ajouter :  
-→ Ouvre une discussion ici : [[Discussions sur GitHub]]  
+→ Ouvre une discussion ici : [[Discussions sur GitHub]] (https://github.com/m2sltco-ux/islam-quiz/discussions/1)  
 ou propose directement tes questions pour le Mode Ramadan !
 
 Dernière mise à jour de cette page : 22 janvier 2026
