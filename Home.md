@@ -1,4 +1,4 @@
 ## 🌐 Navigation
 
-[🇫🇷 Accueil](Accueil) • [🇬🇧 HOME](Home) • [🇸🇦 الرئيسية](Home-ar)
+[🇫🇷 Accueil](Accueil) • [🇬🇧 Home](HOME) • [🇸🇦 الرئيسية](Home-ar)
 
