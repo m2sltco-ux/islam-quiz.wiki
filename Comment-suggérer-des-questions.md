@@ -10,7 +10,5 @@ C'est super simple de proposer tes idées !
 - Tes questions peuvent apparaître dans les modes Classique, Chrono, Infini, QCM et Défi du Jour  
 - Tu aides à créer un outil éducatif utile et baraka pour les musulmans  
 
-## Modèle de question à suivre
-
-### Pour une question **Vrai/Faux**
-
+## C'est quoi le lien pour poser des questions ? 
+Le lien est différant pour chaque langues donc si vous voulez le lien pour poser de questions [c'est celui-ci](https://github.com/m2sltco-ux/islam-quiz/discussions/1) 
