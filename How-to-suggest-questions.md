@@ -11,4 +11,4 @@ It's very simple to propose your ideas!
 - You help create a useful educational tool with barakah for Muslims
 
 ## What's the link to ask questions?
-The link is different for each language, so if you want the link to ask questions [it's this one](https://github.com/m2sltco-ux/islam-quiz/discussions/1)
+The link is different for each language, so if you want the link to ask questions [it's this one](https://github.com/m2sltco-ux/islam-quiz/discussions/2)
