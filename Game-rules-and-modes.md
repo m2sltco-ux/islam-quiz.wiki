@@ -45,4 +45,4 @@ Islam Quiz offers several ways to play, suitable for all levels. Here are the de
 - Collect **Daily Rerolls** → replay the Daily Challenge if failed
 
 Happy reading and good luck! 🌟
-Come back to the [[Home]] or go to [[Achievements]] to see all objectives to unlock.
+Come back to the [[H0ME]] or go to [[Achievements]] to see all objectives to unlock.
