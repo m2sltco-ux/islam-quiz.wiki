@@ -1,4 +1,3 @@
-[🇫🇷 Français](Accueil) • [🇬🇧 English](Home) • [🇸🇦 العربية](Home-ar)
 # Game Rules and Modes
 
 Islam Quiz offers several ways to play, suitable for all levels. Here are the details of each mode.
